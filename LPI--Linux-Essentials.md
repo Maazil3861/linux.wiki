@@ -1,1 +1,3 @@
- . An introduction to Linux 
+  An introduction to Linux 
+  Open source philosophy
+# Distribution  
