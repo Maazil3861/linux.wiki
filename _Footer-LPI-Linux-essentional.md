@@ -1,0 +1,1 @@
+_Footer LPI Linux essentional
