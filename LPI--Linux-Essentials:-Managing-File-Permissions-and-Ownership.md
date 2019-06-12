@@ -1,0 +1,1 @@
+LPI  Linux Essentials: Managing File Permissions and Ownership
