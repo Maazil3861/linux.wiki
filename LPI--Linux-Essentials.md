@@ -1,8 +1,12 @@
-### Linux Evolution and popular operating systems   
-.  An introduction to Linux  
-.  Open source philosophy  
-.  Distribution    
-.  Embedded systems     
+###Linux Evolution and popular operating systems     
+
+1. [[An introduction to Linux|AnIntroductionToLinuxExplained]]
+
+1. [[Open source philosophy|OpenSourcePhilosophyExplained]]
+
+1. [[Distribution|DistributionExplained]]
+
+1. [[Embedded systems|EmbeddedSystemsExplained]]    
      
 ### How  To Access Linux Installation    
 . How to Use the Linux Academy Cloud Playground for this Course  
