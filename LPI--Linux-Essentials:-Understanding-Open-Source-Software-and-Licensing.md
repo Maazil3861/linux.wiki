@@ -1,0 +1,1 @@
+LPI  Linux Essentials: Understanding Open Source Software and Licensing
