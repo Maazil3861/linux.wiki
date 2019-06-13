@@ -27,3 +27,5 @@
 * Software should be free 
 * Free from vendor or government lock-in or control 
 * All applications should be distributed with the source code 
+
+# Distribution 
