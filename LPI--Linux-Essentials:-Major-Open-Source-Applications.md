@@ -26,4 +26,8 @@ Port Number | Protocol  | Server Application
 
 `Port Number 22` : It is reserve for SSH (Secure Shell) server Which is used for encrypting communications and opening a remote shell between a client and server .It is also use for securely copying file for desktop or client system to server.    
    `Port Number 23` :  It is reserve for telnetd Which is used for unencrypted text communication.  
-`Port Number 25` : It is reserve SMTP (Simple Mail Transport Protocol) Which is used for e-mail routing between mailservers . Application Sending mail form system to other mail server.
+`Port Number 25` : It is reserve SMTP (Simple Mail Transport Protocol) Which is used for e-mail routing between mailservers . Application Sending mail form system to other mail server.  
+`Port Number 53` : It is reserve for DNS (Domain Name Server) which is used to change server hostname to IP address.   
+`Port Number 67` : It is reserve for BOOTP (BootStrap Protocol) server which is used network environment.It automatically assign an IP address to client system using DHCP (Dynamic Host Configuration Protocol). 
+`Port Number 80` : It is reserve for HTTP  (HyperText Transfer Protocol) which is used for encrypting communications between a client and server to serve web pages.  
+`Port Number 443` :  It is reserve for HTTPS  (Hypertext Transfer Protocol Secure) .It is secure version of HTTP.  
