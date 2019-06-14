@@ -28,4 +28,40 @@
 * Free from vendor or government lock-in or control 
 * All applications should be distributed with the source code 
 
-# Distribution 
+# Distribution    
+
+Why so many distribution ?
+
+* `GNU Project` : Because It allows to any download,modify and distribute source code for an application.Different types of organisation modify the Linux kernel and redistribute collection  of  GNU software.  
+* A distribution of Linux has it's own combination of utilities,software, and a different build of the Linux kernel.  
+* Linux is so flexible so to perform any specific task that you need to accomplish.  
+* Just remember that all the distribution is Linux that are different configuration of same core component and collection of software and feature.  
+
+`Components of a Linux distribution`  
+* Linux kernel   
+* Core utilities (Bash shell,Basic network utilities,File system tool,etc).  
+* Supplemental software (X11 window setup,Desktop office software,Game and other productivity software).  
+* System services (Login,Security,Systemd,etc).
+* Software Management (install,Remove,Update,etc).  
+
+`Common Linux Distribution`  
+* Slackware : If you install software you compile yourself. 28 online guideline to open and run software in Slackware.  
+* Debian ( stable software ).  
+* Red hat Enterprise Linux ( stable software ).  
+* SUSE   
+* Ubuntu based on Debian 
+* Fedora based on Red hat Enterprise Linux 
+* OpenSUSE based on SUSE   
+* Centos based on Red hat Enterprise Linux  
+
+`Which one should I use`   
+* Server or Desktop  
+* Commercial Or production use
+* Does your hardware support that distribution you choose?  
+
+# Embedded System   
+" operating systems based on the Linux kernel are used in embedded systems such as consumer electronics(i.e set-top boxes,smart Tvs,Personal video recorders,in-vechicle infortaiment,networking equipment(such as routers,switches,wireless access points, wireless routers,machine control,industrial automation,navigation equipment,spacecraft flight software, and medical instruments in general)". Wikipedia Wikimedia Foundation, 29 Nov.2007 
+* Android   
+* Wave Glider robots  
+* Robonaut R2  
+* Medical ( openSUSE )  
