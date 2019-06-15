@@ -43,3 +43,17 @@ Port Number | Protocol  | Server Application
 * CUPS 
 common UNIX Printing system : Open source Print server,Primarily developed by apple . This give a client on a network the 
 ability to print a shared network printer using same server.
+
+# Development Languages
+ *  cathedral model : Restrictive,source code release when software is released. source code Only available active developer which is working on this application .
+*  Bazaar model :    open more,source code is always available via web. Linux kernel follow this model . example Github.
+
+* Development language categories   
+  
+`compiled language` : The compiler language take source code and compile into binary format which is read by computer.It is typically fast as compare to interpreter. If the application is run different computer then again recompile the source code to run the application. Because each operating system have different ways to read 0,1 (binary language) .
+Example of  compiled language C,C++.  
+
+`Interpreter language` : The Interpreter language take source code and directly communicate to operating system without using compiler.If the Application is run different computer then it run but the interpreter version of both computer is same. It slower then compiler program.
+Example of  Interpreter language Python,Java,Perl,PHP.  
+
+`Assembly language` : Write the program which is read directly to the processor.This program is not run other computer without modification of the program. The Assembly language is machine specific.   
