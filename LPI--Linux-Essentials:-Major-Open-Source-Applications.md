@@ -30,4 +30,7 @@ Port Number | Protocol  | Server Application
 `Port Number 53` : It is reserve for DNS (Domain Name Server) which is used to change server hostname to IP address.   
 `Port Number 67` : It is reserve for BOOTP (BootStrap Protocol) server which is used network environment.It automatically assign an IP address to client system using DHCP (Dynamic Host Configuration Protocol). 
 `Port Number 80` : It is reserve for HTTP  (HyperText Transfer Protocol) which is used for encrypting communications between a client and server to serve web pages.  
-`Port Number 443` :  It is reserve for HTTPS  (Hypertext Transfer Protocol Secure) .It is secure version of HTTP.  
+`Port Number 443` :  It is reserve for HTTPS  (Hypertext Transfer Protocol Secure) .It is secure version of HTTP.   
+*  `File Server` 
+1) NFS ( Network File Server ) -common on many UNIX-style operating system which is used to sharing file between client system to server.
+2) Samba/CIFS ( Common Internet File System ) open source implementation of Microsoft's Server Message Block Protocol.This is give the ability  to linux 
