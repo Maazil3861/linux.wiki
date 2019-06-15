@@ -56,4 +56,16 @@ Example of  compiled language C,C++.
 `Interpreter language` : The Interpreter language take source code and directly communicate to operating system without using compiler.If the Application is run different computer then it run but the interpreter version of both computer is same. It slower then compiler program.
 Example of  Interpreter language Python,Java,Perl,PHP.  
 
-`Assembly language` : Write the program which is read directly to the processor.This program is not run other computer without modification of the program. The Assembly language is machine specific.   
+`Assembly language` : Write the program which is read directly to the processor.This program is not run other computer without modification of the program. The Assembly language is machine specific.    
+
+# Package Management Tools and Repositories   
+Definition : A method foe installing software on a Linux system.  
+Package manager which is piece  of software  which tracks library are already install will download the software from the location of internet known as `Repository`.   
+Each distribution has own repository.
+The software is require some file or piece of library is called `Dependency` which is search on the system or download on the internet. 
+* What constitutes a package ?  
+1) Dependency information : What other software is required for whatever is in the package to work ?   
+2) Version information :  
+3) Architecture information : What type of CPU is this package made for ? 
+* Package Management Method  
+1) Installing form source code 
