@@ -69,10 +69,10 @@ The software is require some file or piece of library is called `Dependency` whi
 3) Architecture information : What type of CPU is this package made for ? 
 * Package Management Method  
 1) `Installing form source code` : TO download the tarball file directly from source.Tarball is the package of files a user download the tarball extract the contents and compile the source code itself. Some tarball is script which run the user and it follow some instruction. slack  and Gentoo is follow this installation method.  
-2) `pre-built package` : RAM and .deb etc.
-   * Red Hat Package Manager :   
-      1) Denoted by .rmp file extension. 
-      2) Use on the following distribution.
+2) `pre-built package` : RAM and .deb etc.  
+ a) Red Hat Package Manager :
+   1) Denoted by .rmp file extension. 
+   2) Use on the following distribution.
          * Red Hat Enterprise Linux
          * Fedora 
          * CentOS
@@ -83,14 +83,15 @@ The software is require some file or piece of library is called `Dependency` whi
      * YUM ( command line ) : Red Hat Enterprise Linux,Fedora,CentOS.  
      * Zypper ( command line ) :SUSE,OpenSUSE.  
      * GNOME software  ( graphical ) : Red Hat Enterprise Linux,Fedora,CentOS.   
-     * YeST ( graphical ) : SUSE,OpenSUSE.  
-   * Debian   
-       1 ) Denoted by the .debb file extension.  
-       2) Use on the following distribution. 
-           * Debian
-           * Ubuntu
-           * Linux Mint
-           * Elementary Os
+     * YeST ( graphical ) : SUSE,OpenSUSE. 
+         
+b) Debian :   
+  1) Denoted by the .debb file extension.   
+  2) Use on the following distribution.  
+        * Debian   
+        * Ubuntu
+        * Linux Mint
+        * Elementary Os
    * Packages are installed via command line or graphical tools.   
        * Aptitude ( Command line )
        * GNOME software ( graphical ) 
