@@ -119,9 +119,24 @@ Advance not require by LPI
 -------------------------------------------------------------------------------------------------
 `Clean the file for the update` # yum clean all   
 `Update the system` # yum update
- 
-Home work : rmp -installs/removes/updates individual .rmp files   
--i = installs an rmp file  
--U = updates an rmp file    
--e = erases an rmp file  
--q = queries an rmp file  
+ # RPM Package Management   
+Definition : rmp is use to download a specific files and their.  
+`install software` # rmp -i filename.rpm .This is not show the file and install but the error is show if occur at time.  
+`install software` # rmp -ivh filename.rpm . the `v` option show conformation of install software and `h` option show the progress of installation .  
+For Example: # rmp -ivh links-2.13-1.e17.x86_64.rpm .links is file name,version of application 2.13-1.e17 86_64 system architecture.  
+`verifying files installation` # which softwwarename   
+`details of files` # rmp -q filename   
+`Full details of files` # rmp -qi filename    
+`What package is install on file` # rpm -ql filename        
+`What documentation is install on file`  # rpm -qd filename      
+* If use rmp to install the file does not require to download any extra dependency.  
+`What are dependency on file`  # rmp -qR filename  
+`Check dependency on file before installation`  # rmp -qpR filename.rpm   
+`update the rmp files` # rmp -Uvh filename.rpm   
+`erases rpm file package on the system`  # rpm -e filename  
+`Test files is remove or not on the system `  # rpm --test -e filename 
+# APT Package Management
+
+
+
+
