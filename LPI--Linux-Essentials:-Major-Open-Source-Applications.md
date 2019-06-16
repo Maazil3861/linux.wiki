@@ -96,8 +96,32 @@ b) Debian :
        * Aptitude ( Command line )
        * GNOME software ( graphical ) 
 
-* Software Updates/Upgrades  
+* Software Updates/Upgrades   
 1) Modern distributions check periodically for updates.  
 2) A notifications will then appear on the screen if in a graphical desktop.  
 3) The user has the option to approve the updates.  
-
+# YUM Package Management 
+definition : yu m work with the repositories configured on the system to  install/remove/update package and their dependency.  
+* YUM ( Yellowdog  Updater and Modified )    
+`Search software` # yum search softwarename      
+`information about softwarename ` # yum info softwarename  
+`install software` # yum install softwarename    
+`verifying software installation` # yum list installed softwarename     
+`check software dependency` # deplist softwarename      
+`Remove the software all dependency is not remove it may be needed by other software` # yum remove softwarename     
+`Remove all dependency of software ` # yum autoremove softwarename   
+`Search the which directory of software in system ` # which softwwarename     
+`List of repository with number of package in system` # yum repolist    
+* Repository information save on text under particular directory. # cd /etc/yum.repos.d  
+----------------------------------------------------------------------------------------------
+Advance not require by LPI   
+ ` Check the Repository information` # less CentOS-Base.repo  
+-------------------------------------------------------------------------------------------------
+`Clean the file for the update` # yum clean all   
+`Update the system` # yum update
+ 
+Home work : rmp -installs/removes/updates individual .rmp files   
+-i = installs an rmp file  
+-U = updates an rmp file    
+-e = erases an rmp file  
+-q = queries an rmp file  
