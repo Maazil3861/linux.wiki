@@ -148,4 +148,18 @@ For Example: # rmp -ivh links-2.13-1.e17.x86_64.rpm .links is file name,version 
 `remove all dependency which not use  `  # apt autoremove   
 `update the system after update cache files`# apt upgrade   
 `full update system ` # apt full-upgrade
-# dpkg Package Management 
+# dpkg Package Management  
+`check all software which already install in system `# dpkg --get--selections    
+`check the specific software in already install or not `# dpkg --get--selections packagename     
+`check package name of software` # dpkg-deb -I debian file.deb       
+`check contents of package ` # dpkg-deb --contents  debian file.deb      
+`install package but first update system `   # dpkg -i debian file.deb     
+`update the system ` # apt update    
+`Needed files upgrade` # apt -f upgrade      
+`remove package ` # dpkg -r package name     
+`check package is install` # dpkg -l package name       
+`delete extra dependency and configuration` # dpkg -p package name    
+
+
+
+ 
