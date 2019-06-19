@@ -137,9 +137,8 @@ For Example: # rmp -ivh links-2.13-1.e17.x86_64.rpm .links is file name,version 
 `Test files is remove or not on the system `  # rpm --test -e filename 
 # APT Package Management
 * Different between YUM and APT is `apt` download single file and `yum` download multiple files.     
-update the system in debian go to the repository and update list of package which are available .This synchronize a list 
-what are available of the repository a cache files on the system. This way to install the application your cache get search instant of calling the repository.  
-location of source is cd/etc/apt/sources.list  
+* update the system in debian go to the repository and update list of package which are available .This synchronize a list what are available of the repository a cache files on the system. This way to install the application your cache get sarch instant of calling the repository.  
+ * location of source is cd/etc/apt/sources.list 
 `update system` # apt update   
 `search recent cache files of package `# apt -cahe search <package name>  
 `install package ` # apt install package  <package name>   
