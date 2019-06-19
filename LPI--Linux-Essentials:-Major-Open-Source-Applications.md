@@ -38,10 +38,8 @@ Port Number | Protocol  | Server Application
 2) Samba/CIFS : ( Common Internet File System ) open source implementation of Microsoft's Server Message Block Protocol.This is give the ability  to Linux server to serve file to windows client system on same network.
 * Database server
 1) MySQL/MariaDB : MySQL ( now owned by oracle ) is one of the world's most popular open source database management server.MariaDB is a clone of MySQL not owned by oracle and today it is develop by open source   
-2) PostgrSQL : A bit more advance open source database management system.It is use many purpose such as back-end of  
- website on internet.  
-* CUPS 
-common UNIX Printing system : Open source Print server,Primarily developed by apple . This give a client on a network the 
+2) PostgrSQL : A bit more advance open source database management system.It is use many purpose such as back-end of website on internet.  
+* CUPS (common UNIX Printing system) : Open source Print server Primarily developed by apple . This give a client on a network the 
 ability to print a shared network printer using same server.
 
 # Development Languages
