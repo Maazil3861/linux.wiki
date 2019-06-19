@@ -13,7 +13,10 @@ for example : Game and office software.
 *  open source software licensing    
 1) open source software licensing use a documents to alter that terms with which software released.  
 2) open source software is more free with its rights that it grants to users.  
-3) Beginning of the model : 
+3) Beginning of the model :    
+   a) free software foundation ( FSF ).   
+   b) Open source initiative ( OSI ).
+# Free Software Foundation and the GPL 
 
  
  
