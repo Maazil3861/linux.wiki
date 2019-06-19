@@ -22,7 +22,8 @@
 
 `GNU C COMPILER` : gcc is the GNU C compiler.It utility to convert the text of source code into the binary application file that computer read and execute. It is develop to be fully free software. 
 
-`GPL` : The Linus Torvalds is release their kernel under this license.It lists terms and conditions for copying, modifying and distributing free software.It is written by Richard stallman . 
+`GPL` : The Linus Torvalds is release their kernel under this license.It lists terms and conditions for copying, modifying and distributing free software.It is written by Richard stallman.  
+   
 `The main ideas behind open source philosophy` 
 * Software should be free 
 * Free from vendor or government lock-in or control 
