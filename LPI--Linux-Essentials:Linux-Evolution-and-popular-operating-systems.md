@@ -49,11 +49,12 @@ Why so many distribution ?
 * Slackware : If you install software you compile yourself. 28 online guideline to open and run software in Slackware.  
 * Debian ( stable software ).  
 * Red hat Enterprise Linux ( stable software ).  
-* SUSE   
+* SUSE  ( stable software ).
 * Ubuntu based on Debian 
-* Fedora based on Red hat Enterprise Linux 
+* Fedora based on Red hat Enterprise Linux
+* Centos based on Red hat Enterprise Linux   
 * OpenSUSE based on SUSE   
-* Centos based on Red hat Enterprise Linux  
+
 
 `Which one should I use`   
 * Server or Desktop  
@@ -61,7 +62,7 @@ Why so many distribution ?
 * Does your hardware support that distribution you choose?  
 
 # Embedded System   
-" operating systems based on the Linux kernel are used in embedded systems such as consumer electronics(i.e set-top boxes,smart Tvs,Personal video recorders,in-vechicle infortaiment,networking equipment(such as routers,switches,wireless access points, wireless routers,machine control,industrial automation,navigation equipment,spacecraft flight software, and medical instruments in general)". Wikipedia Wikimedia Foundation, 29 Nov.2007 
+" operating systems based on the Linux kernel are used in embedded systems such as consumer electronics(i.e set-top boxes,smart Tvs,Personal video recorders,in-vechicle infortaiment,networking equipment(such as routers,switches,wireless access points, wireless routers),machine control,industrial automation,navigation equipment,spacecraft flight software, and medical instruments in general)". Wikipedia Wikimedia Foundation, 29 Nov.2007 
 * Android   
 * Wave Glider robots  
 * Robonaut R2  
