@@ -34,7 +34,56 @@ definition : The free software does not means  price and you can not purchase fr
 3) It is `copyleft` approach.  
 4) Two version:   
   a) GPLv2 (1991)  
-  b) GPLv3 (2007) 
+  b) GPLv3 (2007)  
+5) LGPL (Lesser GPL ): it's apply for libraries. 
+6) FDL ( Free Documentation License ). 
+# The Open Source Initiative   
+1) FSF was well established in academic and hobbyist circles,but nit with business.   
+2) Founder in Feb,3,1998 by Eric s.Raymond and Bruce perens.  
+3) Release of Netscape's source code was a catalyst.  
+4)Open source provides the potential for greater security,higher reliability,prevention of vendor lock-in and lower coast.  
+* OSl Approved Licenses ( List of Common License )    
+  
+1 ) GPL/LGPL  
+2) Appache License   
+3) BSD    
+4) FreeBSD  
+5) MPL 2.0 ( Release under Mozilla ) 
+6 ) MIT License  
+Note : LPI you know  different between two organization.  
+*  The definition of Open-source software 
+1) Origin Of the Open Source Definition
+     * Derived form the Debian Free Software Guidelines (DFSG).  
+     * First draft written by Burce perens, retified by Debian community 1997.  
+     * Debian specific reference removed in 1998.  
+2) Definition  
+     * Free Redistribution. 
+     * Source code 
+     * Derived works 
+     * Integrity of the Author's source code  
+     * No Discrimination Against person or group   
+     * No Discrimination Against Fields of Endeavor   
+     * Distribution Of License 
+     *  License Must Not be Specific to a product  
+     * License Must Not Restrict other software  
+     * License Must Be Technology Neutral  
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
 
 
  
