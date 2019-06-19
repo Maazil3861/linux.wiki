@@ -101,7 +101,7 @@ b) Debian : Use .deb
 2) A notifications will then appear on the screen if in a graphical desktop.  
 3) The user has the option to approve the updates.  
 # YUM Package Management 
-definition : yu m work with the repositories configured on the system to  install/remove/update package and their dependency.  
+definition : yum work with the repositories configured on the system to  install/remove/update package and their dependency.  
 * YUM ( Yellowdog  Updater and Modified )    
 `Search software` # yum search softwarename      
 `information about softwarename ` # yum info softwarename  
@@ -136,7 +136,17 @@ For Example: # rmp -ivh links-2.13-1.e17.x86_64.rpm .links is file name,version 
 `erases rpm file package on the system`  # rpm -e filename  
 `Test files is remove or not on the system `  # rpm --test -e filename 
 # APT Package Management
-
-
-
-
+* Different between YUM and APT is `apt` download single file and `yum` download multiple files.     
+update the system in debian go to the repository and update list of package which are available .This synchronize a list 
+what are available of the repository a cache files on the system. This way to install the application your cache get search instant of calling the repository.  
+location of source is cd/etc/apt/sources.list  
+`update system` # apt update   
+`search recent cache files of package `# apt -cahe search <package name>  
+`install package ` # apt install package  <package name>   
+` verifying package` which <package name>  
+`remove package ` # apt remove <package name>  
+`remove all configuration after remove the application `  # apt remove --purge  
+`remove all dependency which not use  `  # apt autoremove   
+`update the system after update cache files`# apt upgrade   
+`full update system ` # apt full-upgrade
+# dpkg Package Management 
