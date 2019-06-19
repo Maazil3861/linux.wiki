@@ -42,9 +42,10 @@ Port Number | Protocol  | Server Application
 * CUPS (common UNIX Printing system) : Open source Print server Primarily developed by apple . This give a client on a network the 
 ability to print a shared network printer using same server.
 
-# Development Languages
- *  cathedral model : Restrictive,source code release when software is released. source code Only available active developer which is working on this application .
-*  Bazaar model :    open more,source code is always available via web. Linux kernel follow this model . example Github.
+# Development Languages  
+* Managing an open source project,
+ 1) `cathedral model` : Restrictive,source code release when software is released. source code Only available active developer which is working on this application .
+2) `Bazaar model` : open more,source code is always available via web. Linux kernel follow this model . example Github.
 
 * Development language categories   
   
@@ -57,7 +58,7 @@ Example of  Interpreter language Python,Java,Perl,PHP.
 `Assembly language` : Write the program which is read directly to the processor.This program is not run other computer without modification of the program. The Assembly language is machine specific.    
 
 # Package Management Tools and Repositories   
-Definition : A method foe installing software on a Linux system.  
+Definition : A method of installing software on a Linux system.  
 Package manager which is piece  of software  which tracks library are already install will download the software from the location of internet known as `Repository`.   
 Each distribution has own repository.
 The software is require some file or piece of library is called `Dependency` which is search on the system or download on the internet. 
