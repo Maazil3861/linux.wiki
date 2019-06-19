@@ -18,7 +18,7 @@
 
 # Open source philosophy  
 
-`GNU` : It is not Unix.It is different from Unix.It do not use any original source code yet their software is meet to be compatible form Unix software. Their is not yet fully available GNU operating system. Their for GNU project is use Linux kernel. The (FSF) Free Software Foundation is sponsor the GNU project. 
+`GNU` : It is not Unix.It is different from Unix.It do not use any original source code yet their software is meet to be compatible form Unix software. Their is not yet fully available GNU operating system. There for GNU project is use Linux kernel. The (FSF) Free Software Foundation is sponsor the GNU project. 
 
 `GNU C COMPILER` : gcc is the GNU C compiler.It utility to convert the text of source code into the binary application file that computer read and execute. It is develop to be fully free software. 
 
