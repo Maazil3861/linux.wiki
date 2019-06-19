@@ -67,13 +67,41 @@ Note : LPI you know  different between two organization.
      *  License Must Not be Specific to a product  
      * License Must Not Restrict other software  
      * License Must Be Technology Neutral  
+# Creative Commons   
 
-
-
-
-
-
-
+Founder by Lawrence Lessig on January 15,2001.   
+Inspired in part by the GPL.  
+Sought to dispel the `cloud of uncertainty`.  
+Some Right Reserved . 
+* Creative Commons Licensing
+    * Based Upon copyright not a replacement for it.
+    * The license   
+        * Attribution (modification)
+        * Attribution-ShareAlike (modification,Under same license)
+        * Attribution-NoDrrivs (redistribute is sold and free, No modification)
+        * Attribution-NoCommercial(modification,No sold, no release Under same license)
+        * Attribution-NoCommercial-ShareAlike(modification,No sold,Under same license)
+        * Attribution-NoCommercial-NoDrrivs(No modification,No sold,Under same license)   
+ 
+  
+1 ) Creative Commons Usage    
+   *  Youtube    
+   *  Wikipedia   
+   *  Internet Achive     
+   *  Ficker      
+   *  Vimeo        
+   *  MIT open sourceware  
+# Open Source Business Models 
+How do you make money on something that is given away for free ?  
+1) Donation  
+2) Bounties ( Solve problem )      
+3) Hardware vendors   
+  a) Intel   
+  b) AMD  
+4) Paid Support 
+   a) Cygnus (1989)   
+   b) Red Hat (1999) 
+   c) SuSE  (1992) Support open source in 2000. 
 
 
 
