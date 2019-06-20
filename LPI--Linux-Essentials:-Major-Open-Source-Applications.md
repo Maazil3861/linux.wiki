@@ -1,6 +1,6 @@
 # Desktop Application 
 * `fireFox Web Browser` : It is default web browser on Linux.   
-* `Liber Office` : It familiar to Microsoft office. It also use to open Microsoft Office files.2019 Its free.    
+* `LibreOffice` : It familiar to Microsoft office. It also use to open Microsoft Office files.2019 Its free.    
 * `GNU Image Mainpulation Program` : Is is similar to Adobe Photoshop . GIM is free.     
 Note  Alt+F2 is search particular application,command.
 
