@@ -63,9 +63,29 @@ Note [user@username ~] $ here ~ is show home directory.
 `environment variable that modifies bash history behavior` $ echo $HISTCONTROL   
 `show history of command with their index number` $ history  
 `Run history command` $ ! number of command in history   
-
+# Shell Configuration Files  
   
- 
+
+The Bash configuration file Order - login shell  
+1) during a login shell,these configuration script files are called in this order   
+     * /etc/profile : system wide environment and startup program used a login shell 
+    * THen the order branches out ,the first file that is found is used ,all of the others are ignored even if they exist.  
+
+       * ~/.bash_profile : system wide environment and startup program used a login shell 
+       * ~/.bash_login   
+       * ~/.profile
+       * Next bashrc is called followed /etc/bashrc
+       * /etc/bash  : system wide function and  aliases              
+etc/profile.d : location of extra environment startup
+.bash profile: used to set user specific shell environment preferences.   
+.bash logout  : Run when the user logs out of a login shell, not terminal does not exist  on every system.  
+.bashrc : non-login file that stores user specific function and aliases.   
+# Shell Variables
+
+
+
+
+
 
 
 
