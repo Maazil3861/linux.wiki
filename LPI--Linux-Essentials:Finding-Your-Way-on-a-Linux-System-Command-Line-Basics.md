@@ -55,16 +55,17 @@ Note : shutdown,reboot command by administration
 `back to previous diretory` $ cd - 
 `back to previous diretory` $ cd ~  
 Note [user@username ~] $ here ~ is show home directory.  
+# Command Line Syntax - Command History and Command Completion   
+* `.bash history file` Hidden file within the home directory that contains a log of commands entered at the bash prompt.  
+* `TAB` key is your friend when  it comes to command completion and having long file and directory name autocomplete at the bash prompt for you 
+`show contents of file` cat filename   
+`environment variable keep how many lines of history` $ echo $HISTFILESIZE  
+`environment variable that modifies bash history behavior` $ echo $HISTCONTROL   
+`show history of command with their index number` $ history  
+`Run history command` $ ! number of command in history   
 
-
-
-
-
-
-
-
-
-
+  
+ 
 
 
 
