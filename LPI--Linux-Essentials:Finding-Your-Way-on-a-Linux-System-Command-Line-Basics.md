@@ -34,8 +34,16 @@ Note : shutdown,reboot command by administration
 `shutdown system without administration` $ poweroff  
 `shutdown system by using shutdown and switch` shutdown --help  
 `display top running process on system` $ top     
-
-
+# Command Line Syntax - uname  
+`Display kernel name same` $ uname  
+`Display kernel name same` $ uname -s  
+`Display kernel number` $ uname -r   
+`Display kernel build version ` $ uname -v  
+`Display machine type ` $ uname -m   
+`Display machine type( processor information ` $ uname -p    
+`Display operating system name` $ uname -o  
+`Display all information above the syntax` $ uname -a  
+ # Command Line Syntax - cd and pwd
 
 
 
