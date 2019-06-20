@@ -1,1 +1,20 @@
-LPI  Linux Essentials: ICT Skills and Working in Linux 
+# Desktop Skills 
+1. Wide variety of desktop environment  
+1.  Office productivity suites (Libreoffice,Open office)  
+1.  Web browsers  (Mozilla,Chrome,Opera) 
+1.  Email Applications ( thunderbird by Mozilla)  
+1.  File saving 
+1.  Terminal applications   
+* Popular Desktop Environments  
+1. GNOME by default (RHEL,Centos,Fedora)  
+1. KDE  by default ( SUSE,Kubuntu) 
+1. XFCE  
+# Hands-On: Desktop Skills    
+Home page is user directory open by default in file manager in Linux.     
+Debian desktop is similar to Microsoft desktop.Default file manager is dolphin.    
+XFCE desktop is similar to macos environment..Default file manager is thunar. In thunar manager user directory is not Home page.   
+ * LPI is require to create document and presentation (Libreoffice) form Linux desktop.  
+# Getting to the Command Line 
+
+
+ 
