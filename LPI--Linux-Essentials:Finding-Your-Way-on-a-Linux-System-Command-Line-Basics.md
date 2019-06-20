@@ -24,6 +24,29 @@ Note: /home/user not in PATH .Because the script is run in home directory we req
 # Command Line Syntax - Basic Commands  
 `display your currently logged in user` $ whoami    
 `display your currently logged in user` $ echo $LOGNAME  
+`Substitute user change to another user on the system` $ su username   
+`exit the user account` & exit  
+`switch root account` su -    
+Note : shutdown,reboot command by administration  
+`rebooting system without administration` $ init 6   
+`shutdown system without administration` $ init 0  
+`shutdown system without administration` $ halt   
+`shutdown system without administration` $ poweroff  
+`shutdown system by using shutdown and switch` shutdown --help  
+`display top running process on system` $ top     
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
