@@ -15,6 +15,9 @@ Debian desktop is similar to Microsoft desktop.Default file manager is dolphin.
 XFCE desktop is similar to macos environment..Default file manager is thunar. In thunar manager user directory is not Home page.   
  * LPI is require to create document and presentation (Libreoffice) form Linux desktop.  
 # Getting to the Command Line 
-
-
+1 RHEL Go to Application then click the favorites and open terminal.It is under system tool area terminal application.  
+2 Terminal Emulators By Desktop : a) GNOME,XFCE = Terminal b) KDE = Konsole c) Enlightenment =Terminology   
+`Access any terminal in any environment` Ctrl+Alt+(f1-f7)     
+`Open terminal to other system` SSh username@IP address of remote system   
+# Industry Uses of Linux, Cloud Computing and Virtualization   
  
