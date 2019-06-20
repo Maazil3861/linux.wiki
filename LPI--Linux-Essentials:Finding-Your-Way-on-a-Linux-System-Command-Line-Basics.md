@@ -81,7 +81,20 @@ etc/profile.d : location of extra environment startup
 .bash logout  : Run when the user logs out of a login shell, not terminal does not exist  on every system.  
 .bashrc : non-login file that stores user specific function and aliases.   
 # Shell Variables
-
+`check the PWD environment variable `$ echo $PWD  
+`check the OLDPWD environment variable` $ echo $OLDPWD  
+Note : system change the value of environment variable based on how we done.  
+`List out all environment variables in alphabetic order` $ set      
+`create own environment variable` variablename="contents of variable"    
+`show the value of specific environment variable` $ echo $environmentvariablename  
+`Open new bash` $ bash  
+`show the value of specific environment variable after open new bash` $ echo $environmentvariablename   
+Note : That time new environment variable  value is not show  .Because I am create local environment variable.  
+`export variable and its value to other shell` $ export environmentvariablename 
+Note : Then open new shell . That time old environment variable value is not change.
+`show the value of specific environment variable after open new bash` $ echo $environmentvariablename  
+Note : If the environment variable directory is not show in `PATH` command then add environment variable in directory.Then go add directory and run the command using $PATH. if $ signed not use then old value is change 
+`Add the environment variable path` $ PATH=$PATH:/directory  
 
 
 
