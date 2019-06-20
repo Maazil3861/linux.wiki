@@ -19,5 +19,37 @@ XFCE desktop is similar to macos environment..Default file manager is thunar. In
 2 Terminal Emulators By Desktop : a) GNOME,XFCE = Terminal b) KDE = Konsole c) Enlightenment =Terminology   
 `Access any terminal in any environment` Ctrl+Alt+(f1-f7)     
 `Open terminal to other system` SSh username@IP address of remote system   
-# Industry Uses of Linux, Cloud Computing and Virtualization   
+# Industry Uses of Linux, Cloud Computing and Virtualization      
+* Web server 
+   * Over 66% of the internet is on Linux(2007 report) 
+   * Apache and Nginx
+
+* Supercomputer 
+   * CERN run scientific Linux and CentOS with the $10 billion large hadron collider 
+   * IBM iDataplex  
+* SQL Database Servers  
+   * ORACLE
+    
+* Cloud computing 
+  * Google Applications
+  * Dropbox 
+  * Amazon Web Services 
+  * Evernote    
+  * Docker 
+  * Openshift  
+* Virtualization 
+  * Hypervisor 
+  * Guest    
+* Popular  Virtualization Software 
+  *  VMWare 
+  * KVM/QEMU  
+  * XEN  
+  * VirtualBox  
+
+
+
+
+
+
+
  
