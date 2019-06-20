@@ -1,23 +1,32 @@
 # Command Line Syntax - ls     
 * ls : list the contents of a directory and their attributes.      
-`It show home directory`  ls   
-`hide and unhide  directories and files show ` ls -a    
-`Long listing, showing file and directory ownership,permissions ans sizes` ls -l   
+`It show home directory`$  ls   
+`hide and unhide  directories and files show `$ ls -a    
+`Long listing, showing file and directory ownership,permissions ans sizes`$ ls -l   
 Type and permission ( file mode) | owner name of file | group owner | Size in byte | month date year last modify | file name  
-`large file at top same` ls -Sl  " why S is capital "   
-`large file at top same` ls -l is   
-`large file at bottom` ls -lrS " why S is capital "    
-`Working ls Directly form directories` ls -l directoryname or ls directoryname  
+`large file at top same`$ ls -Sl  " why S is capital "   
+`large file at top same`$ ls -l is   
+`large file at bottom`$ ls -lrS " why S is capital "    
+`Working ls Directly form directories`$ ls -l directoryname or ls directoryname  
 `list directories recursively` ls -R .config  
-`displaying last time modify files and directories at top` ls -t    
+`displaying last time modify files and directories at top`$ ls -t    
 # Command Line Syntax - $PATH and Case Sensitivity   
 * `env` list all the environment variables set for current shell environment.  
 * The `PATH` environment variable contains all list of all the directories that bash will lock in for application or script to run.  
-`show current ls directory` which ls   
-`show current directory contains ` /directoryname/ls   
-`environment variables` env 
+`show current ls directory`$  which ls   
+`show current directory contains `$ /directoryname/ls   
+`environment variables`$ env 
 `path environment variables` $ echo $PATH   
 Note: /home/user not in PATH .Because the script is run in home directory we require to change the command .use   .filename.extensionoffile example .hello.sh or right full directory name with file name example /home/user/hello.sh       
 . = Current directory    
 .. = One directory up    
-`Run script without directory name` filename.extensionoffile example hello.sh
+`Run script without directory name`$  filename.extensionoffile example hello.sh
+# Command Line Syntax - Basic Commands  
+`display your currently logged in user` $ whoami    
+`display your currently logged in user` $ echo $LOGNAME  
+
+
+
+
+
+
