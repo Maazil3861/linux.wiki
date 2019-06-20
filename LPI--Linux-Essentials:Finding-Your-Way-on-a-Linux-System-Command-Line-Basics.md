@@ -46,6 +46,17 @@ Note : shutdown,reboot command by administration
  # Command Line Syntax - cd and pwd   
 * `Pwd` print working directory the current directory that you are in.  
 * `cd` change directory to path specified i.e cd/path/to/folder .if entered by itself with on path, you will change back to the home directory of the user you are currently logged in with.  
+`current directory show same` $ pwd  
+`current directory show same` $ echo $PWD  
+`change directory same ` $  cd.direcoryname   
+`change directory same ` $  cd direcoryname  
+ `change directory same ` $  cd/path/to/directory  
+`Go to home directory`$  cd    
+`back to previous diretory` $ cd - 
+`back to previous diretory` $ cd ~  
+Note [user@username ~] $ here ~ is show home directory.  
+
+
 
 
 
