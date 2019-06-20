@@ -43,7 +43,10 @@ Note : shutdown,reboot command by administration
 `Display machine type( processor information ` $ uname -p    
 `Display operating system name` $ uname -o  
 `Display all information above the syntax` $ uname -a  
- # Command Line Syntax - cd and pwd
+ # Command Line Syntax - cd and pwd   
+* `Pwd` print working directory the current directory that you are in.  
+* `cd` change directory to path specified i.e cd/path/to/folder .if entered by itself with on path, you will change back to the home directory of the user you are currently logged in with.  
+
 
 
 
