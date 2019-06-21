@@ -7,7 +7,7 @@
 * Solaris ( now owned by oracle )
 * Other Unix variants ( AIX,HP-UX,etc )  
 
- `UNIX` : Unix develop  in the 1970s at the Bell Labs research center by Ken Thompson, Dennis Ritchie, and others.     
+ `UNIX` : Unix develop  in 1970s at the Bell Labs research center by Ken Thompson, Dennis Ritchie, and others.     
 [List of  different variants of Unix operating system](http://www.albion.com/security/intro-3.html) 
  
 `MINIX` : Minix is an operating system based on a microkernel architecture develop by  Andrew s.Tenebaum in 1987.   
