@@ -116,14 +116,14 @@ For example : $ ls[Ww]eather[Rr]eport199[0-9]?2017*
 * '' Single quotes anything within these gets treated literally, disables any special character functionally.  
 * \ Backslash, escape character disables any special character functionally that immediately follows it.  
 * Quotes around spaces or an  escape character preceding a space will be treated literally.    
-`value is given to echo variable `$ echo "The currently logged on user is $LOGNAME"    
-`NO-hide $ in string using single quote and assign value to variable $ echo 'The currently logged on user is $LOGNAME'         
+`value is given to echo variable `$ echo "The currently logged on user is $LOGNAME"         
+`NO-hide $ in string using single quote and assign value to variable` $ echo 'The currently logged on user is $LOGNAME'         
 `Hide the $ in string and assign the value to variable` $ echo "Hay ,Can I borrow $3.5  It not show $3  
-`NO-Hide the $ in string and assign the value to variable` $ echo "Hay ,Can I borrow \$3.5  It show $3.5 
+`NO-Hide the $ in string and assign the value to variable` $ echo "Hay ,Can I borrow \$3.5  It show $3.5        
 `Use for file and directory full name with white space cover same ` $ ls maaz\shaikh   
-`Use for file and directory full name with white space cover same ` $ ls 'maaz shaikh' 
-`Use for file and directory full name with white space cover same ` $ ls "maaz shaikh"   
-`extend the command line using \ backslash` ls \ `new line add the command`      
+`Use for file and directory full name with white space cover same ` $ ls 'maaz shaikh'     
+`Use for file and directory full name with white space cover same ` $ ls "maaz shaikh"       
+`extend the command line using \ backslash` $ ls \ `new line add the command`      
 # Formatting Commands  
 for example [user@maazil ~] 
 user login | @ separate hostname to username|After @ hostname computer name itself | After hostname ~ show home directory  
