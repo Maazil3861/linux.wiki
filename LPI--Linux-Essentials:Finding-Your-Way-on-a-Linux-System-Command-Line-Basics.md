@@ -132,8 +132,16 @@ $ ls -l documents/
 ls is command | -l is parameter | documents is optional   
 Command : what to do? | options : how to do it? | arguments : What to do it on?  
 
- 
+# Locate, Find, and Whereis    
+* `locate` search a local database of files and folders looking for item that match the search criteria.  
+* `find` search the file system for files that match the search criteria. find/path/to/folder filename  
+* when using the find command to search for part of a file name use globbing within single quotes. find/path/to/folder 'filename'  
+* `whereis` locates binary source and manual page for a command.     
 
+`search with their name` $ locate passwd  
+`search with their name`  $ find /home/user/.config -name '*.text'  
+`search command,source file and manual page` $ whereis cd   
+Note find bit slow to locate.But is provide accurate result.locate search or directory which is update daily basis.find   search itself. find command if the directory is not written then it search on current directory
 
 
 
