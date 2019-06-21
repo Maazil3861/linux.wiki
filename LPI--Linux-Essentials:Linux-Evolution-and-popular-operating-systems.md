@@ -41,7 +41,7 @@ Why so many distribution ?
 `Components of a Linux distribution`  
 * Linux kernel   
 * Core utilities (Bash shell,Basic network utilities,File system tool,etc).  
-* Supplemental software (X11 window setup,Desktop office software,Game and other productivity software).  
+* Supplemental software (X11 window setup,Desktop office software,Game and other productivity software).    
 * System services (Login,Security,Systemd,etc).
 * Software Management (install,Remove,Update,etc).  
 
@@ -62,7 +62,7 @@ Why so many distribution ?
 * Does your hardware support that distribution you choose?  
 
 # Embedded System   
-" operating systems based on the Linux kernel are used in embedded systems such as consumer electronics(i.e set-top boxes,smart Tvs,Personal video recorders,in-vechicle infortaiment,networking equipment(such as routers,switches,wireless access points, wireless routers),machine control,industrial automation,navigation equipment,spacecraft flight software, and medical instruments in general)". Wikipedia Wikimedia Foundation, 29 Nov.2007 
+" operating systems based on the Linux kernel are used in embedded systems such as consumer electronics(i.e set-top boxes,smart Tvs,Personal video recorders,in-vechicle infortaiment,networking equipment(such as routers,switches,wireless access points, wireless routers),machine control,industrial automation,navigation equipment,spacecraft flight software, and medical instruments in general)".  By Wikipedia Foundation, 29 Nov.2007 
 * Android   
 * Wave Glider robots  
 * Robonaut R2  
