@@ -32,7 +32,17 @@ Where computer data is stored on a storage device within a certain manner.
 `temp` application is use to store temporary data     
 `usr` contain own set directory that close the root directory,find more application and system documentation  
 `var` log files,printer files etc 
+ # Absolute and Relative Paths    
+`cd .` show the current directory  
+`cd ..` go to one directory up   
+`cd -` return to last directory. which access previously    
+`cd ~` change to home directory   
+* Absolute path start form root directory (/) 
+* Relative Path not start form root directory (/)   
+`Recursively show directory and files` $ ls -R documents/   
+`go to three directory up` $ cd ../../..   
  
+
 
 
 
