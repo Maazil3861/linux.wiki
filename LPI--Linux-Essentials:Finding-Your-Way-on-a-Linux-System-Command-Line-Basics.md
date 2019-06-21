@@ -112,9 +112,27 @@ Note : If the environment variable directory is not show in `PATH` command then 
 For example : $ ls[Ww]eather[Rr]eport199[0-9]?2017*   
 `check inside of directory` ls directoryname/*/    
 # Quoting
+* "" double quotes contains strings and any variable or commands within them get evaluated or acted on.  
+* '' Single quotes anything within these gets treated literally, disables any special character functionally.  
+* \ Backslash, escape character disables any special character functionally that immediately follows it.  
+* Quotes around spaces or an  escape character preceding a space will be treated literally.    
+`value is given to echo variable `$ echo "The currently logged on user is $LOGNAME"    
+`NO-hide $ in string using single quote and assign value to variable $ echo 'The currently logged on user is $LOGNAME'         
+`Hide the $ in string and assign the value to variable` $ echo "Hay ,Can I borrow $3.5  It not show $3  
+`NO-Hide the $ in string and assign the value to variable` $ echo "Hay ,Can I borrow \$3.5  It show $3.5 
+`Use for file and directory full name with white space cover same ` $ ls maaz\shaikh   
+`Use for file and directory full name with white space cover same ` $ ls 'maaz shaikh' 
+`Use for file and directory full name with white space cover same ` $ ls "maaz shaikh"   
+`extend the command line using \ backslash` ls \ `new line add the command`      
+# Formatting Commands  
+for example [user@maazil ~] 
+user login | @ separate hostname to username|After @ hostname computer name itself | After hostname ~ show home directory  
+$ = regular user and # = root user  
+$ ls -l documents/   
+ls is command | -l is parameter | documents is optional   
+Command : what to do? | options : how to do it? | arguments : What to do it on?  
 
-
-
+ 
 
 
 
