@@ -15,7 +15,7 @@ Type and permission ( file mode) | owner name of file | group owner | Size in by
 * The `PATH` environment variable contains all list of all the directories that bash will lock in for application or script to run.  
 `show current ls directory`$  which ls   
 `show current directory contains `$ /directoryname/ls   
-`environment variables`$ env 
+`environment variables`$ env    
 `path environment variables` $ echo $PATH   
 Note: /home/user not in PATH .Because the script is run in home directory we require to change the command .use   .filename.extensionoffile example .hello.sh or right full directory name with file name example /home/user/hello.sh       
 . = Current directory    
@@ -51,14 +51,14 @@ Note : shutdown,reboot command by administration
 `change directory same ` $  cd.direcoryname   
 `change directory same ` $  cd direcoryname  
  `change directory same ` $  cd/path/to/directory  
-`Go to home directory`$  cd    
-`back to previous diretory` $ cd - 
-`back to previous diretory` $ cd ~  
+`Go to home directory`$  cd        
+`back to previous diretory` $ cd -          
+`back to previous diretory` $ cd ~      
 Note [user@username ~] $ here ~ is show home directory.  
 # Command Line Syntax - Command History and Command Completion   
 * `.bash history file` Hidden file within the home directory that contains a log of commands entered at the bash prompt.  
-* `TAB` key is your friend when  it comes to command completion and having long file and directory name autocomplete at the bash prompt for you 
-`show contents of file` cat filename   
+* `TAB` key is your friend when  it comes to command completion and having long file and directory name autocomplete at the bash prompt for you     
+`show contents of file` cat filename       
 `environment variable keep how many lines of history` $ echo $HISTFILESIZE  
 `environment variable that modifies bash history behavior` $ echo $HISTCONTROL   
 `show history of command with their index number` $ history  
@@ -90,10 +90,10 @@ Note : system change the value of environment variable based on how we done.
 `Open new bash` $ bash  
 `show the value of specific environment variable after open new bash` $ echo $environmentvariablename   
 Note : That time new environment variable  value is not show  .Because I am create local environment variable.  
-`export variable and its value to other shell` $ export environmentvariablename 
-Note : Then open new shell . That time old environment variable value is not change.
+`export variable and its value to other shell` $ export environmentvariablename       
+Note : Then open new shell . That time old environment variable value is not change.    
 `show the value of specific environment variable after open new bash` $ echo $environmentvariablename  
-Note : If the environment variable directory is not show in `PATH` command then add environment variable in directory.Then go add directory and run the command using $PATH. if $ signed not use then old value is change 
+Note : If the environment variable directory is not show in `PATH` command then add environment variable in directory.Then go add directory and run the command using $PATH. if $ signed not use then old value is change.    
 `Add the environment variable path` $ PATH=$PATH:/directory  
 
 
