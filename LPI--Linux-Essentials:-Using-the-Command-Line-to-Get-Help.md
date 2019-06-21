@@ -43,7 +43,12 @@ T              |Displays the top page for a topic
 Q              |Exits form the info page system                                                              
  
 # More Local Documentation  
-                                                   
-
-
+* Documentation on Linux outside of man,info page on those directories.  
+/usr/doc/packagenaem  
+/usr/share/doc/packagename  
+/usr/shar/doc/packages/packagename   
+`Go to any one directory` cd /usr/share/doc    
+`check what is in the documentation` which packagename  
+`open the documentation contents` cat which packagename/README  
+`#=` comments lines of text ignored by scripts   
 
