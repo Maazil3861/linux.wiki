@@ -1,7 +1,8 @@
 # Desktop Application 
 * `fireFox Web Browser` : It is default web browser on Linux.   
 * `LibreOffice` : It familiar to Microsoft office. It also use to open Microsoft Office files.2019 Its free.    
-* `GNU Image Mainpulation Program` : Is is similar to Adobe Photoshop . GIM is free.     
+* `GNU Image Mainpulation Program` : Is is similar to Adobe Photoshop . GIM is free.   
+     
 Note  Alt+F2 is search particular application,command.
 
 `Sampling of various Linux Desktop Environments`  
@@ -38,7 +39,7 @@ Port Number | Protocol  | Server Application
 * `Port Number 443` :  It is reserve for HTTPS  (Hypertext Transfer Protocol Secure) .It is secure version of HTTP.   
 *  File Server 
 1) NFS ( Network File Server ) : common on many UNIX-style operating system which is used to sharing file between client system to server.
-2) Samba/CIFS : ( Common Internet File System ) open source implementation of Microsoft's Server Message Block Protocol.This is give the ability  to Linux server to serve file to windows client system on same network.
+2) Samba/CIFS : ( Common Internet File System ) open source implementation of Microsoft's Server Message Block Protocol.This is give the ability to Linux server to serve file form windows client system on same network.
 * Database server
 1) MySQL/MariaDB : MySQL ( now owned by oracle ) is one of the world's most popular open source database management server.MariaDB is a clone of MySQL not owned by oracle and today it is develop by open source   
 2) PostgrSQL : A bit more advance open source database management system.It is use many purpose such as back-end of website on internet.  
@@ -61,7 +62,8 @@ Example of  Interpreter language Python,Java,Perl,PHP.
 `Assembly language` : Write the program which is read directly to the processor.This program is not run other computer without modification of the program. The Assembly language is machine specific.    
 
 # Package Management Tools and Repositories   
-Definition : A method of installing software on a Linux system.  
+* Definition : A method of installing software on a Linux system.  
+  
 Package manager which is piece  of software that tracks what programs and libraries are already install will download the software from the location of internet known as `Repository`.   
 Each distribution has own repository.
 The software is require some file or piece of library is called `Dependency` which is search on the system or download on the internet. 
@@ -73,7 +75,7 @@ The software is require some file or piece of library is called `Dependency` whi
 1) `Installing form source code` : TO download the tarball file directly from source.Tarball is the package of files a user download the tarball extract the contents and compile the source code itself. Some tarball is script which run the user and it follow some instruction. slack  and Gentoo is follow this installation method.  
 2) `pre-built package` : RAM and .deb etc.     
  
- a) Red Hat Package Manager : Use RAM
+ a) Red Hat Enterprise Linux and SUSE Package Manager : Use RAM
    1) Denoted by .rmp file extension. 
    2) Use on the following distribution.
          * Red Hat Enterprise Linux
