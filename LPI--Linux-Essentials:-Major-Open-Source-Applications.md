@@ -113,37 +113,35 @@ definition : yum work with the repositories configured on the system to  install
 `install software` # yum install softwarename    
 `verifying software installation` # yum list installed softwarename     
 `check software dependency` # deplist softwarename      
-`Remove the software all dependency is not remove it may be needed by other software` # yum remove softwarename     
-`Remove all dependency of software ` # yum autoremove softwarename   
 `Search the which directory of software in system ` # which softwwarename     
 `List of repository with number of package in system` # yum repolist    
-* Repository information save on text under particular directory. # cd /etc/yum.repos.d  
-----------------------------------------------------------------------------------------------
-Advance not require by LPI   
- ` Check the Repository information` # less CentOS-Base.repo  
--------------------------------------------------------------------------------------------------
 `Clean the file for the update` # yum clean all   
-`Update the system` # yum update
+`Update the system` # yum update   
+`Remove the software dependency` # yum remove softwarename     
+`Remove all dependency of software ` # yum autoremove softwarename  
+Note : All dependency is not remove by using yum remove command.Because some dependence is needed by other software in the system.            
+* Repository information save on text under particular directory. # cd /etc/yum.repos.d     
  # RPM Package Management   
 Definition : rmp is use to download a specific files and their.  
-`install software` # rmp -i filename.rpm .This is not show the file and install but the error is show if occur at time.  
-`install software` # rmp -ivh filename.rpm . the `v` option show conformation of install software and `h` option show the progress of installation .  
-For Example: # rmp -ivh links-2.13-1.e17.x86_64.rpm .links is file name,version of application 2.13-1.e17 86_64 system architecture.  
+`install software` # rmp -i filename.rpm .This is not show the is file and install but the error is show if occur at time.    
+`install software` # rmp -ivh filename.rpm . the `v` option show conformation of install software and `h` option show the progress of installation)     
+For Example: # rmp -ivh links-2.13-1.e17.x86_64.rpm .links (file name,version of application 2.13-1.e17 86_64 system architecture.  
 `verifying files installation` # which softwwarename   
 `details of files` # rmp -q filename   
 `Full details of files` # rmp -qi filename    
 `What package is install on file` # rpm -ql filename        
 `What documentation is install on file`  # rpm -qd filename      
-* If use rmp to install the file does not require to download any extra dependency.  
 `What are dependency on file`  # rmp -qR filename  
 `Check dependency on file before installation`  # rmp -qpR filename.rpm   
 `update the rmp files` # rmp -Uvh filename.rpm   
 `erases rpm file package on the system`  # rpm -e filename  
-`Test files is remove or not on the system `  # rpm --test -e filename 
+`Test files is remove or not on the system `  # rpm --test -e filename
+
+* If use rmp to install the file does not require to download any extra dependency.     
 # APT Package Management
 * Different between YUM and APT is `apt` download single file and `yum` download multiple files.     
 * update the system in debian go to the repository and update list of package which are available .This synchronize a list what are available of the repository a cache files on the system. This way to install the application your cache get sarch instant of calling the repository.  
- * location of source is cd/etc/apt/sources.list 
+ * location of source is cd/etc/apt/sources.list      
 `update system` # apt update   
 `search recent cache files of package `# apt -cahe search <package name>  
 `install package ` # apt install package  <package name>   
