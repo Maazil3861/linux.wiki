@@ -25,6 +25,8 @@
   * Manage (update) 
   * Retire (support)   
 
+* life Cycle Management   
+
 life Cycle Management | years    | Release Management  | years 
 ----------------------|----------|---------------------|-------- 
 RHEL                  |10 years  |RHEL                 |3-4 years 
