@@ -62,7 +62,8 @@ Note : if move script file in PATH then file of name using run script.
 `create if condition`$ if [ "1"== "1" ]; then echo "string" fi .The `;` is optional.   
 `create if-else condition ` $ if [ "$PWD" == "$HOME" ]; then echo "string1" else "string2" fi .The `;` is optional.   
   
-  
+# Shell Scripting Part 2  
+
 
 
 
