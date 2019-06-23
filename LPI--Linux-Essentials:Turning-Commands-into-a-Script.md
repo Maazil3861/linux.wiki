@@ -33,7 +33,38 @@ gg = go to top of file.
 shift+a = append text end of line.  
 `open vi/vim text editor` $ vi/vim    
 * if you learn extra then use `vimtutor` vim tutorial .  
-# Shell Scripting Part 1
+# Shell Scripting Part 1 
+Note : perform series of command.not fixed .ssh extension is script file  
+`#!/bin/bash` : The "shebang" the first line in a bash script that tells bash what scripting language is being used.  
+`#` being a comment a line that is ignored in the script but acts as documentation for someone viewing the script contents.  
+* `basic if statement`   
+if [something]  
+then  
+do this thing  
+fi    
+* `basic if-else statement`    
+if [something]    
+then    
+do this thing  
+else   
+do this other thing instead   
+fi  
+  
+* check permission   
+-rwxr-xr-x   
+rwx user | r-x group | r-x other | x means executable  |  
+ 
+`open script file` $ vim filename.ssh     
+`change the mode of file permission` $ chmod +x failename    
+`create `din` directory ` $ makdir bin   
+` move `din` director  in to `PATH` `  mv filename din/   
+Note : if move script file in PATH then file of name using run script.  
+`create if condition`$ if [ "1"== "1" ]; then echo "string" fi .The `;` is optional.   
+`create if-else condition ` $ if [ "$PWD" == "$HOME" ]; then echo "string1" else "string2" fi .The `;` is optional.   
+  
+  
+
+
 
 
 
