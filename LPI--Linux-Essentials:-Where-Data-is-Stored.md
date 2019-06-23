@@ -16,3 +16,12 @@ Note : processes directory is /proc
 `top running process ` $ top  
 Note : Kill the process to enter their PID .  
 
+# System Logging 
+Note : Log files use administrator for security and other purpose. More log files under /var/log directory.   
+Not : log folder and their description (which information is store on this log file).    
+`show the log file` # ls 
+boot.log file : This file record information of system boot.  
+messages file also known sys log file :  what is going on in the system.It's general purpose of log file that content information of various services run on computer not every services.  
+secure log file : basically user defense report.  
+`open log file `# dmesg | less  
+`specific log` # demsg | grep console   
