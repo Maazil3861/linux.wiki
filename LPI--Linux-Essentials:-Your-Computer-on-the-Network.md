@@ -1,4 +1,4 @@
-# Linux Processes  
+# Basic Networking 
 * IP ( internet protocol) address  
 * Subnet Mask (netmask) address (more accurate information of IP).  
 * Gateway address (communicate between two network ).  
@@ -14,6 +14,24 @@ More network setting
 Router  
    * Router direct network traffic to their destinations.Collection of routing information are stored in `routing tables`.  
 
-# System Logging  
-  
-   
+# Networking in Linux   
+* `ifconfig` and `ip addr show` : View your IP address configuration settings.  
+* `ip router show` and `router` and `netstat -r` : view your default router (getway) setting.  
+* `test network connectivity`: ping -c 3 linuxacademy.com  
+* `/etc/hosts`:  local name resolution file for the local host and for small network.  
+* `/etc/resolv.conf` : file that contains the IP adress(es) of DNS servers the system should contact.      
+ 
+`view your IP address configuration same ` $ ip addr show   
+Note : `link` `inet` is local address.   
+Note : `ehtho` `inet`actual address of system and communicate to other system in the network.  
+Note : `link/ether` MAC address of interface. 
+
+`view your IP address configuration same ` $ ifconfig    
+Note : `inet` IP4 version address.    
+Note : `inet6` IP6 version address.   
+
+`getaway address` $ ip router show
+`getaway address old method` $ router   
+`getaway address` $ netstat -r
+ `website IP address ` $ host domainname  
+`change connectivity of website` $ ping host_or_IP  
