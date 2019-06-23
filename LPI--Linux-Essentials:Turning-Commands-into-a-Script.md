@@ -63,9 +63,11 @@ Note : if move script file in PATH then file of name using run script.
 `create if-else condition ` $ if [ "$PWD" == "$HOME" ]; then echo "string1" else "string2" fi .The `;` is optional.   
   
 # Shell Scripting Part 2  
+Note : create for loop in script. 
+* for variable in item1 item2 item3 do command to execute on $variable done      
 
-
-
+`creating for loop in script` for `i` in item1 item2 item3 do echo "$i" done      
+`creating for loop in script` for `i` in {1..10} do echo "$i" done
 
 
 
