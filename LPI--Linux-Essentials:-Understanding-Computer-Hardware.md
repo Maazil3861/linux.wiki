@@ -14,6 +14,7 @@
 `information of motherboard,BIOS,processor and RAM on a system` # dmidecode  
 ` information of hard disk` # lsblk      
 ` information of hard disk without human readable form` # df   
-` information of hard disk with human readable form` # df -h  
-Note: /dev all hard disk location. name of hard disk is dev/sda second dev/sdb third dev/sdc and partition is dev/sda1 ,dev/sd2 etc.         
+` information of hard disk with human readable form` # df -h    
+ 
+Note:/dev all hard disk location. name of hard disk is dev/sda second dev/sdb so on and partition is dev/sda1 ,dev/sd2 etc.         
  
