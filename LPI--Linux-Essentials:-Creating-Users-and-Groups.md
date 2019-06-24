@@ -11,6 +11,10 @@
 `check group ID and more information` $ cat/etc/group   
 `create user ` # useradd -G groupID -m -c "usr full name" username     
 Note : -G is second group |-m is for create home directory for new user.| user name is use for login.    
-`verify the userID` $ id eva   
- 
-
+`verify the userID` $ id eva     
+` group information  ` $ cat /etc/default/useradd    
+`new user file allocate automatically` $ ls -a /etc/skel   
+`change user password` $ sudo password username    
+`user account password save encrypted location`$ cat /etc/shadow   
+username | password encrypted | password last change | number of days change password | max days to change password | password warning period   
+`check user login` $ last  
