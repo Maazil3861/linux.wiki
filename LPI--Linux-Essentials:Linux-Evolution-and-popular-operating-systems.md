@@ -41,7 +41,7 @@ Why so many distribution ?
 `Components of a Linux distribution`  
 * Linux kernel   
 * Core utilities (Bash shell,Basic network utilities,File system tool,etc).  
-* Supplemental software (X11 window setup,Desktop office software,Game and other productivity software).    
+* Supplemental software (X11 window setup,Desktop office software,Game,etc).    
 * System services (Login,Security,Systemd,etc).
 * Software Management (install,Remove,Update,etc).  
 
