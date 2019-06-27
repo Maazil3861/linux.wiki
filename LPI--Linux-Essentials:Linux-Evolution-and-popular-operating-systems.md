@@ -46,7 +46,7 @@ Why so many distribution ?
 * Software Management (install,Remove,Update,etc).  
 
 `Common Linux Distribution`  
-* Slackware : If you install software you compile yourself. 28 online guideline to open and run software in Slackware.  
+* Slackware : If you install software you compile yourself.28 online guideline to open and run software in Slackware.  
 * Debian ( stable software ).  
 * Red hat Enterprise Linux ( stable software ).  
 * SUSE  ( stable software ).
