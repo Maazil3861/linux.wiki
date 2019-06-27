@@ -12,7 +12,7 @@
  
 `MINIX` : Minix is an operating system based on a microkernel architecture develop by  Andrew s.Tenebaum in 1987.   
 
-`LINUX` : Linux is an operating system based on the Linux kernel develop by Linus Torvalds  on September 17, 1991.The Linux operating system architecture is different from Minix operating system.The Linux operating system handle device driver.The device driver use software components that talk directly to computer hardware and kernel of the operating system.1000 of distribution is help to improve the Unix kernel. The distribution is the collection of software ans Linux kernel package together and release full operating system.  
+`LINUX` : Linux is an operating system based on the Linux kernel develop by Linus Torvalds  on September 17, 1991.The Linux operating system architecture is different from Minix operating system.The Linux operating system handle device driver.The device driver use software components that talk directly to computer hardware and kernel of the operating system.1000 of distribution is help to improve the Unix kernel. The distribution is the collection of software and Linux kernel package together and release full operating system.  
 
 `GNU` : GNU project start from Richard Stallman. It is not Unix. It is aim to create fully free Linux clone.Their philosophy that all the source   code of software should be free to any one review and change.     
 
